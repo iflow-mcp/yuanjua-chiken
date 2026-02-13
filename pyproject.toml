@@ -1,5 +1,5 @@
 [project]
-name = "chiken"
+name = "iflow-mcp_yuanjua-chiken"
 version = "0.2.4"
 description = "ChiKen!"
 readme = "README.md"
@@ -36,6 +36,10 @@ dependencies = [
     "tokenizers>=0.21.1",
     "uvicorn>=0.34.3",
 ]
+
+[project.scripts]
+chiken-mcp = "mcp_entry:main"
+
 [project.optional-dependencies]
 dev = [
     "ruff>=0.12.8",
